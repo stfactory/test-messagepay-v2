@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "YourProduct — Tagline Goes Here",
+    "description": "A one-sentence description of your product for SEO and social sharing. Replace this with your actual value proposition.",
+    "favicon": "🚀"
+  },
+  "brand": {
+    "name": "YourProduct",
+    "accentColor": "#F59E0B"
+  },
+  "hero": {
+    "headline": "The main headline that grabs attention",
+    "subheadline": "A supporting sentence or two that explains what your product does and why it matters. Keep it clear and compelling.",
+    "cta": "Join the Waitlist",
+    "ctaUrl": "#waitlist"
+  },
+  "problem": {
+    "title": "The Problem",
+    "description": "Describe the pain point your target users face. Be specific — mention the frustration, the wasted time, the cost. Make the reader nod and think 'yes, that's exactly my problem.'"
+  },
+  "solution": {
+    "title": "A Better Way",
+    "description": "Explain what your product does differently. Focus on the outcome, not the technology. What changes for the user? What becomes possible that wasn't before?"
+  },
+  "features": [
+    {
+      "icon": "⚡",
+      "title": "Feature One",
+      "description": "Describe a key capability of your product. Focus on the benefit, not the feature itself."
+    },
+    {
+      "icon": "🎯",
+      "title": "Feature Two",
+      "description": "Another key benefit. What does this enable your users to do that they couldn't before?"
+    },
+    {
+      "icon": "🔒",
+      "title": "Feature Three",
+      "description": "A third differentiator. Why should users trust your product over alternatives?"
+    },
+    {
+      "icon": "🚀",
+      "title": "Feature Four",
+      "description": "One more reason to care. What makes your approach unique or better?"
+    }
+  ],
+  "cta": {
+    "title": "Ready to get started?",
+    "description": "Be among the first to try it. Join our waitlist and get early access when we launch.",
+    "buttonText": "Get Early Access",
+    "collectEmail": true
+  },
+  "footer": {
+    "text": "\u00a9 2026 YourProduct. All rights reserved."
+  }
+}
